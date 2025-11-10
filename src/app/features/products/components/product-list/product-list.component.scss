@@ -1,0 +1,112 @@
+/* ---------- Container ---------- */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+/* ---------- Header ---------- */
+h3 {
+  font-weight: 600;
+  color: #333;
+}
+
+/* ---------- Card Grid ---------- */
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.col-md-4 {
+  flex: 1 1 calc(33.333% - 1.5rem);
+  display: flex;
+}
+
+/* ---------- Material Card ---------- */
+mat-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+mat-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* ---------- Image ---------- */
+mat-card img {
+  height: 180px;
+  object-fit: cover;
+}
+
+/* ---------- Content ---------- */
+mat-card-content {
+  padding: 1rem;
+}
+
+mat-card-content h4 {
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+  color: #222;
+}
+
+mat-card-content p {
+  color: #555;
+  font-weight: 500;
+}
+
+/* ---------- Actions ---------- */
+mat-card-actions {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.5rem 1rem 1rem;
+}
+
+/* ---------- Button Styling ---------- */
+button[mat-button] {
+  text-transform: capitalize;
+  font-weight: 500;
+}
+
+button[color="warn"] {
+  background-color: #ff5252;
+  color: #fff;
+  border-radius: 6px;
+}
+
+button[color="warn"]:hover {
+  background-color: #e53935;
+}
+
+button[color="primary"] {
+  background-color: #1976d2;
+  color: #fff;
+  border-radius: 6px;
+}
+
+button[color="primary"]:hover {
+  background-color: #1565c0;
+}
+
+button[color="accent"] {
+  background-color: #26a69a;
+  color: #fff;
+  border-radius: 6px;
+}
+
+button[color="accent"]:hover {
+  background-color: #009688;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 768px) {
+  .col-md-4 {
+    flex: 1 1 100%;
+  }
+  mat-card img {
+    height: 200px;
+  }
+}

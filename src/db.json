@@ -1,0 +1,100 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Wireless Mouse",
+      "categoryId": 1,
+      "price": 599,
+      "stock": 120,
+      "rating": 4.5,
+      "description": "Compact wireless mouse with ergonomic design.",
+      "createdAt": "2024-01-15T10:30:00Z",
+      "updatedAt": "2024-02-02T15:20:00Z",
+      "images": [
+        "https://picsum.photos/200?random=1",
+        "https://picsum.photos/200?random=2"
+      ]
+    },
+    {
+      "id": "2",
+      "name": "Bluetooth Headphones",
+      "categoryId": 1,
+      "price": 2499,
+      "stock": 75,
+      "rating": 4.8,
+      "description": "Noise-cancelling over-ear Bluetooth headphones.",
+      "createdAt": "2024-01-18T09:00:00Z",
+      "updatedAt": "2024-02-05T12:00:00Z",
+      "images": [
+        "https://picsum.photos/200?random=3",
+        "https://picsum.photos/200?random=4"
+      ]
+    },
+    {
+      "id": "3",
+      "name": "Mechanical Keyboard",
+      "categoryId": 2,
+      "price": 3501,
+      "stock": 50,
+      "rating": 4.6,
+      "description": "RGB backlit mechanical keyboard with blue switches.",
+      "createdAt": "2024-01-25T08:45:00Z",
+      "updatedAt": "2024-02-10T11:15:00Z",
+      "images": [
+        "https://picsum.photos/200?random=5"
+      ]
+    },
+    {
+      "id": "e646",
+      "name": "dd",
+      "price": 45,
+      "description": "ggg",
+      "image": "gggg"
+    },
+    {
+      "id": "b4b3",
+      "name": "battery",
+      "price": 10,
+      "description": "speed ,limitless",
+      "image": "https://picsum.photos/200?random=5"
+    },
+    {
+      "id": "5991",
+      "name": "ELECTIRC BIKE",
+      "price": 100000,
+      "description": "No petrol,save your money",
+      "image": "https://picsum.photos/200?random=5"
+    }
+  ],
+  "categories": [
+    {
+      "id": "1",
+      "name": "Accessories",
+      "description": "All electronic accessories and gadgets."
+    },
+    {
+      "id": "2",
+      "name": "Keyboards",
+      "description": "Mechanical and membrane keyboards."
+    },
+    {
+      "id": "3",
+      "name": "Laptops",
+      "description": "All types of laptops and notebooks."
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "name": "Admin User",
+      "email": "admin@example.com",
+      "role": "admin"
+    },
+    {
+      "id": "2",
+      "name": "Sales Executive",
+      "email": "sales@example.com",
+      "role": "sales"
+    }
+  ]
+}

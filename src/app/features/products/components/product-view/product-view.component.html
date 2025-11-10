@@ -1,0 +1,32 @@
+<p>product-view works!</p>
+<div class="container mt-4">
+
+  <button mat-button color="primary" (click)="goBack()">
+    ← Back
+  </button>
+
+  <mat-card *ngIf="product" class="view-card">
+    <img mat-card-image [src]="product.image" alt="{{product.name}}">
+
+    <mat-card-content>
+      <h2>{{ product.name }}</h2>
+
+      <p class="price">₹{{ product.price }}</p>
+
+      <p><strong>Description:</strong></p>
+      <p>{{ product.description }}</p>
+
+      <p><strong>Product ID:</strong> {{ product.id }}</p>
+    </mat-card-content>
+
+    <mat-card-actions>
+      <button mat-raised-button color="primary" [routerLink]="['/products/edit', product.id]">
+        Edit Product
+      </button>
+      <button mat-raised-button color="warn" (click)="goBack()">
+        Close
+      </button>
+    </mat-card-actions>
+  </mat-card>
+
+</div>
